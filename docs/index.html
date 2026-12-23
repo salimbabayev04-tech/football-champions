@@ -1,0 +1,27 @@
+<!DOCTYPE html>
+<html lang="ru">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<meta name="theme-color" content="#0d1b12">
+<meta name="apple-mobile-web-app-capable" content="yes">
+<meta name="apple-mobile-web-app-status-bar-style" content="black-translucent">
+<link rel="manifest" href="manifest.webmanifest">
+<link rel="apple-touch-icon" href="icon-180.png">
+<meta name="apple-mobile-web-app-title" content="Champions">
+<title>Football Champions</title>
+<meta name="claude:search" content="A football management game in the style of World Soccer Champs: pick a real European club, set line-ups and tactics, buy and sell players and play seasons with domestic leagues, cups and European competitions. Matches can be simulated instantly, followed as text commentary or watched as a 2D animation of dots on a pitch. Several people can play on one device taking turns.">
+  <script type="module" crossorigin src="./assets/index-wBh8dFuQ.js"></script>
+  <link rel="stylesheet" crossorigin href="./assets/index-Aa0BppwQ.css">
+</head>
+<body>
+<div id="app"><div style="padding:40px;text-align:center;color:#cfe">⚽ Загрузка…</div></div>
+<script>
+document.documentElement.style.background = '#0d1b12';
+window.addEventListener('error', function (e) {
+  var a = document.getElementById('app'); if (!a || a.getAttribute('data-ok')) return;
+  a.innerHTML = '<div style="padding:24px;color:#fff;font-family:sans-serif"><h3>Ошибка запуска</h3><p style="color:#f99">' + String(e.message || e.type) + '</p><p>Сделайте скриншот и отправьте его.</p><button onclick="location.reload()" style="font-size:18px;padding:10px">Обновить</button></div>';
+}, true);
+</script>
+</body>
+</html>
